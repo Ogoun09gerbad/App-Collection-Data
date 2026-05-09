@@ -3,6 +3,8 @@
 A modern Streamlit web application for scraping, analyzing, and visualizing vehicle listings (cars, motorcycles, rentals) from Dakar Auto.  
 The project integrates web scraping, data cleaning, storage, and interactive dashboards in a single tool.
 
+Acess on my app live: https://app-collection-data.streamlit.app/
+
 ---
 
 ## 📌 Features
