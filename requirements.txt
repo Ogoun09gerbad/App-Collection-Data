@@ -1,0 +1,15 @@
+numpy
+bs4
+requests
+scipy
+matplotlib
+pandas
+streamlit
+seaborn
+pybase64
+
+pandas
+beautifulsoup4
+plotly
+
+
